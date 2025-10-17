@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.pyc
+
+# AWS
+*.zip
+.aws/
+
+# Terraform  
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# IDE
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
